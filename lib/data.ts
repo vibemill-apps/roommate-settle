@@ -60,3 +60,4 @@ export const data: DashboardData = {
     { from: 'Charlie', to: 'Diana', amount: 0 }, // minimal, but we keep
   ],
 };
+// idk
